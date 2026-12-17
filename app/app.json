@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "Nemo",
+    "slug": "nemo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#090806"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ruthikx.nemo"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#090806",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ruthikx.nemo",
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow Nemo to use the microphone for voice transaction entry.",
+          "speechRecognitionPermission": "Allow Nemo to convert your voice into transaction entries."
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 25
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "66ed9bec-0d54-4ca1-a02e-206a2e9eaca7"
+      }
+    }
+  }
+}

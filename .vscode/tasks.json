@@ -1,0 +1,557 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Scaffold Nemo Expo app",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"create-expo-app@latest",
+				"app",
+				"--template",
+				"blank-typescript"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Scaffold Nemo Expo app noninteractive",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"-y",
+				"create-expo-app@latest",
+				"app",
+				"--template",
+				"blank-typescript",
+				"--yes"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Initialize Nemo server",
+			"type": "shell",
+			"command": "mkdir",
+			"args": [
+				"server"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Prepare server package",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"init",
+				"-y"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Initialize server package",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\server && npm init -y && npm install express cors helmet dotenv mongoose zod && npm install -D typescript tsx @types/node @types/express @types/cors"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Install Expo Router dependencies",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\app && npx expo install expo-router react-native-safe-area-context react-native-screens expo-linking expo-constants expo-status-bar && npm install @tanstack/react-query zustand"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Install app state dependencies",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\app && npm install @tanstack/react-query zustand --legacy-peer-deps"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Typecheck Nemo app",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\app && npx tsc --noEmit"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build Nemo server",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\server && npm run build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Start Nemo API",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\server && npm run dev"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Check Nemo API health",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"curl.exe -s http://localhost:4000/health"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Start Nemo Expo app",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\app && npm start -- --tunnel"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Find local network address",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"for /f \"tokens=2 delims=:\" %a in ('ipconfig ^| findstr /c:\"IPv4 Address\"') do @echo %a"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Show local network configuration",
+			"type": "shell",
+			"command": "ipconfig",
+			"isBackground": false
+		},
+		{
+			"label": "Install app dependencies",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\app && npm install --legacy-peer-deps react-hook-form zod @hookform/resolvers expo-secure-store expo-notifications expo-document-picker expo-speech-recognition expo-speech expo-haptics react-native-reanimated react-native-gifted-charts react-native-pdf"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Install server auth and pipeline dependencies",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\server && npm install bcryptjs jsonwebtoken express-rate-limit multer pdfjs-dist groq-sdk node-cron"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Install server dependency types",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\server && npm install -D @types/bcryptjs @types/jsonwebtoken @types/multer @types/node-cron"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build server core",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\server && npm run build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Rebuild server core",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\server && npm run build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Compile server core",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\server && npm run build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build complete server API",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\server && npm run build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Compile complete API",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\server && npm run build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Typecheck complete Nemo app",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\app && npx tsc --noEmit"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Recheck Nemo app types",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\app && npx tsc --noEmit"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run Nemo finance test",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\server && npm test"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build final Nemo server",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\server && npm run build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Final Nemo API smoke test",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"curl.exe -s http://localhost:4000/health"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Inspect Nemo Git repositories",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"git -C C:\\Users\\win10\\Documents\\Nemo\\app rev-parse --show-toplevel && git -C C:\\Users\\win10\\Documents\\Nemo\\app status --short && git -C C:\\Users\\win10\\Documents\\Nemo\\app log -1 --oneline && git -C C:\\Users\\win10\\Documents\\Nemo\\app remote -v && git -C C:\\Users\\win10\\Documents\\Nemo rev-parse --show-toplevel"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Review Git state fully",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"git -C C:\\Users\\win10\\Documents\\Nemo\\app status --short --untracked-files=all && git -C C:\\Users\\win10\\Documents\\Nemo\\app remote -v"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Move Git metadata to project root",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"move C:\\Users\\win10\\Documents\\Nemo\\app\\.git C:\\Users\\win10\\Documents\\Nemo\\.git"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Locate app Git metadata",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"git -C C:\\Users\\win10\\Documents\\Nemo\\app rev-parse --git-dir && dir /a C:\\Users\\win10\\Documents\\Nemo\\app"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Check root Git metadata path",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"if exist C:\\Users\\win10\\Documents\\Nemo\\.git (echo root .git exists) else (echo root .git absent) && if exist C:\\Users\\win10\\Documents\\Nemo\\app\\.git (echo app .git exists) else (echo app .git absent)"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Copy Git metadata to root",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"robocopy C:\\Users\\win10\\Documents\\Nemo\\app\\.git C:\\Users\\win10\\Documents\\Nemo\\.git /E /COPY:DAT /R:1 /W:1"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Verify root Git repository",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"git -C C:\\Users\\win10\\Documents\\Nemo rev-parse --show-toplevel && git -C C:\\Users\\win10\\Documents\\Nemo log -1 --oneline && git -C C:\\Users\\win10\\Documents\\Nemo status --short"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Unify and stage Nemo project",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"rmdir /s /q C:\\Users\\win10\\Documents\\Nemo\\app\\.git && git -C C:\\Users\\win10\\Documents\\Nemo add -A && git -C C:\\Users\\win10\\Documents\\Nemo status --short && git -C C:\\Users\\win10\\Documents\\Nemo rev-parse --show-toplevel && git -C C:\\Users\\win10\\Documents\\Nemo check-ignore C:\\Users\\win10\\Documents\\Nemo\\app\\.env C:\\Users\\win10\\Documents\\Nemo\\app\\node_modules C:\\Users\\win10\\Documents\\Nemo\\server\\node_modules"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Verify single root Git repository",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"git -C C:\\Users\\win10\\Documents\\Nemo rev-parse --show-toplevel && git -C C:\\Users\\win10\\Documents\\Nemo\\app rev-parse --show-toplevel && git -C C:\\Users\\win10\\Documents\\Nemo\\server rev-parse --show-toplevel && git -C C:\\Users\\win10\\Documents\\Nemo status --short && git -C C:\\Users\\win10\\Documents\\Nemo ls-files app/.env server/.env && if exist C:\\Users\\win10\\Documents\\Nemo\\app\\.git (echo Nested app repository remains) else (echo No nested app repository)"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Stage final Git updates",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"git -C C:\\Users\\win10\\Documents\\Nemo add -A && git -C C:\\Users\\win10\\Documents\\Nemo status --short"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Install EAS build dependencies",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"app",
+				"install",
+				"expo-dev-client",
+				"--save",
+				"--save-exact"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Install EAS CLI locally",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"app",
+				"install",
+				"eas-cli",
+				"--save-dev",
+				"--save-exact"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Start Nemo Android development build",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\app && npx -y eas-cli@latest build -p android --profile development"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Configure and start Nemo Android build",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\app && npx -y eas-cli@latest build:configure && npx -y eas-cli@latest build -p android --profile development --non-interactive"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Check Nemo build status",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\app && npx -y eas-cli@latest build:list --limit=1 --json"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "View Nemo build logs",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\app && npx -y eas-cli@latest build:view e9e240f4-ddc8-4eb5-a3b3-21da997b1664"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Fetch Nemo build logs",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d C:\\Users\\win10\\Documents\\Nemo\\app && npx -y eas-cli@latest build:view e9e240f4-ddc8-4eb5-a3b3-21da997b1664 --json"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Download Nemo build log",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"curl.exe -L \"https://storage.googleapis.com/eas-workflows-production/logs/66ed9bec-0d54-4ca1-a02e-206a2e9eaca7/e9e240f4-ddc8-4eb5-a3b3-21da997b1664/2026-12-16T07%3A55%3A40Z-8683fb4f-7019-4486-bb06-cd3cb44ef6f5.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20261216%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261216T075745Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=6b1762feb3802d0eba026108a779891a5e1f1a1221ca12c6fa3eb18218e308adc10d76d58c9b16ea3ac98e19ebbdb79313e52752b8b745519435f0b8ad28273f48931d2e17bcd31009181445f846375c596dca93be561b1e684dfef04d1d74330444dee796f9fc27eb0abf07d2a72ca444550a8772a539ed114b86b3718f11e56976e7ada471e3c44a838bd29b1b09050d1dd43b887f1756e7a48f939e22d6e0ee839fbc2370ec41910152370fafaa6b62092b2a618d9b4079a5441215d389e142e8a6199bd37c1295d98708bc29eedee88572f74e9ffba3ae36cb81c9aae34ec63dd8ee9c7398c040eb2f8a6637a0c5daa40f8b8d3c1e1fadcc9b8ec8c98ea\""
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Read signed Nemo build log",
+			"type": "shell",
+			"command": "curl.exe",
+			"args": [
+				"-L",
+				"https://storage.googleapis.com/eas-workflows-production/logs/66ed9bec-0d54-4ca1-a02e-206a2e9eaca7/e9e240f4-ddc8-4eb5-a3b3-21da997b1664/2026-12-16T07%3A55%3A40Z-8683fb4f-7019-4486-bb06-cd3cb44ef6f5.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20261216%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261216T075745Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=6b1762feb3802d0eba026108a779891a5e1f1a1221ca12c6fa3eb18218e308adc10d76d58c9b16ea3ac98e19ebbdb79313e52752b8b745519435f0b8ad28273f48931d2e17bcd31009181445f846375c596dca93be561b1e684dfef04d1d74330444dee796f9fc27eb0abf07d2a72ca444550a8772a539ed114b86b371e3c44a838bd29b1b09050d1dd43b887f1756e7a48f939e22d6e0ee839fbc2370ec41910152370fafaa6b62092b2a618d9b4079a5441215d389e142e8a6199bd37c1295d98708bc29eedee88572f74e9ffba3ae36cb81c9aae34ec63dd8ee9c7398c040eb2f8a6637a0c5daa40f8b8d3c1e1fadcc9b8ec8c98ea"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Read Nemo dependency log",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"curl.exe -L \"https://storage.googleapis.com/eas-workflows-production/logs/66ed9bec-0d54-4ca1-a02e-206a2e9eaca7/e9e240f4-ddc8-4eb5-a3b3-21da997b1664/2026-12-16T07%3A55%3A40Z-8683fb4f-7019-4486-bb06-cd3cb44ef6f5.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256^&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20261216%2Fauto%2Fstorage%2Fgoog4_request^&X-Goog-Date=20261216T075745Z^&X-Goog-Expires=900^&X-Goog-SignedHeaders=host^&X-Goog-Signature=6b1762feb3802d0eba026108a779891a5e1f1a1221ca12c6fa3eb18218e308adc10d76d58c9b16ea3ac98e19ebbdb79313e52752b8b745519435f0b8ad28273f48931d2e17bcd31009181445f846375c596dca93be561b1e684dfef04d1d74330444dee796f9fc27eb0abf07d2a72ca444550a8772a539ed114b86b371e3c44a838bd29b1b09050d1dd43b887f1756e7a48f939e22d6e0ee839fbc2370ec41910152370fafaa6b62092b2a618d9b4079a5441215d389e142e8a619e2cc29eedee88572f74e9ffba3ae36cb81c9aae34ec63dd8ee9c7398c040eb2f8a6637a0c5daa40f8b8d3c1e1fadcc9b8ec8c98ea\""
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Reproduce Nemo dependency install",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"app",
+				"ci",
+				"--legacy-peer-deps"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
