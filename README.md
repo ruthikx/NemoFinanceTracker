@@ -1,6 +1,6 @@
 # Nemo - AI Personal Finance Tracker
 <p align="center">
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7ffb03e0-95db-4252-83a8-663c66f7512e" />
+<img width="1672" height="941" alt="Nemo Finance Tracker Hero Banner" src="https://github.com/user-attachments/assets/ebb01481-fb65-4a14-8335-06c60e224144" />
 </p>
 
 Nemo is a full-stack personal finance application that combines:
