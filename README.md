@@ -3,6 +3,20 @@
 <img width="1672" height="941" alt="Nemo Finance Tracker Hero Banner" src="https://github.com/user-attachments/assets/ebb01481-fb65-4a14-8335-06c60e224144" />
 </p>
 
+## 🤝 Contributing
+
+Contributions are welcome! NemoFinanceTracker is an open-source project, and developers are encouraged to help improve it.
+
+You can contribute by:
+- Suggesting new features.
+- Improving the UI/UX.
+- Adding themes and customization options.
+- Fixing bugs and improving performance.
+
+If you have an idea or want to work on an improvement, feel free to [open an issue](https://github.com/ruthikx/NemoFinanceTracker/issues) or submit a pull request.
+
+Every contribution is appreciated!
+
 Nemo is a full-stack personal finance application that combines:
 
 - a dark, gold-themed Expo React Native mobile app;
